@@ -263,6 +263,39 @@
       margin-bottom: 4px;
     }
 
+    .highlight-certifications {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 4px;
+    }
+
+    .highlight-cert {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cert-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex: 0 0 22px;
+    }
+
+    .highlight-cert .highlight-num {
+      margin-bottom: 0;
+      font-size: 1.3rem;
+    }
+
     .highlight-label {
       font-size: 0.86rem;
       color: var(--text-muted);
@@ -598,8 +631,17 @@
         <div class="highlight-label">End-to-End ICT Project &amp; Stakeholder Delivery</div>
       </div>
       <div class="highlight-card">
-        <div class="highlight-num">PSM I®</div>
-        <div class="highlight-label">Scrum.org Certified &amp; PMP® Exam Candidate</div>
+        <div class="highlight-certifications">
+          <span class="highlight-cert">
+            <span class="cert-icon" aria-hidden="true">✓</span>
+            <span class="highlight-num">PSM I®</span>
+          </span>
+          <span class="highlight-cert">
+            <span class="cert-icon" aria-hidden="true">✓</span>
+            <span class="highlight-num">ISTQB®</span>
+          </span>
+        </div>
+        <div class="highlight-label">Scrum.org &amp; ISTQB® Certified • PMP® Exam Candidate</div>
       </div>
     </div>
 
